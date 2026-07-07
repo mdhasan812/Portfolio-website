@@ -1,0 +1,281 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+header{
+  padding: 1.5rem 4rem;
+  width: 100%;
+
+}
+nav{
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+.mary{
+  font-size: 26px;
+  font-weight: 600;
+  color: black;
+
+}
+.nav-r{
+  color:#FD6E0A ;
+}
+.nav-links{
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+.nav-links a{
+  text-decoration: none;
+  color: #999; 
+}
+.nav-btn{
+  color: white;
+  background-color: #FD6E0A;
+  border: none;
+  padding: 0.7rem 1rem ;
+  border-radius: 6px;
+  font-size: 1.1rem;
+
+}
+
+/* hero-section */
+.hero{
+  width: 80%;
+  margin: 0 auto;
+  padding: 1.5rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+}
+.left-p{
+  color: #999;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.hero-left h1{
+  font-size: 2.5rem;
+  color: black;
+  font-weight: 700;
+}
+.hero-left2{
+  color: #999;
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.6;
+  padding-bottom: 1rem;
+}
+
+
+
+.leftbtn-downloawd{
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+ 
+}
+.hero-btn{
+  color: white;
+  background-color: #FD6E0A;
+  border: none;
+  padding: 0.7rem 1rem ;
+  border-radius: 6px;
+  font-size: 1.1rem;
+}
+.hero-btn-cont {
+  color: black;
+  border: 1px solid  #FD6E0A;
+  padding: 0.7rem 1.1rem ;
+  border-radius: 6px;
+  font-size: 1.1rem;
+}
+
+ .hero-mary img{
+  width: 100%;
+  max-width: 400px;
+ }
+.hero-section{
+  background-color:#fff8f3;
+}
+
+/* About-section */
+.about{
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 2.5rem;
+  background-color: #fff8f2;
+}
+
+.about-me{
+  text-align: center;
+  padding: 4rem;
+}
+.about-me h2{
+  font-size: 2.5rem;
+  font-weight: 650;
+  color: black;
+}
+.about-me p{
+  color: #999;
+  font-size: 0.7rem;
+  width: 600px;
+  margin:0 auto ;
+}
+.about-grid{
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.about-card{
+  background-color: #fff8f0;
+  box-shadow: 0px 0px 1px gray;
+  padding: 1rem;
+}
+.about-card p{
+  color: #999;
+  font-size: 0.8rem;
+}
+.about-card h3{
+  color: #613131;
+  font-size: 1rem;
+}
+
+.what-i{
+  margin: 60px auto;
+  text-align: center;
+  width: 80%;
+  /* margin-top: 20px; */
+}
+.what-i h2{
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: black;
+
+}
+.what-i p{
+  font-size: 0.8rem;
+  color: gray;
+  line-height: 1.5;
+}
+
+.what-flex{
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 5rem;
+}
+.what-card{
+  background-color: #FFFFFF;
+  padding: 1rem 0.8rem;
+  box-shadow: 0px 0px 8px #e0d7d7;
+  border: 1px solid aliceblue;
+}
+.logo-heading img{
+  height: 35px;
+  padding-bottom: 0.5rem;
+}
+.logo-heading h2{
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding-bottom: 0.3rem;
+}
+.logo-heading p{
+  color: gray;
+  font-size: 0.6rem;
+  text-align: justify;
+}
+.summery-section{
+  width: 80%;
+  margin: 0 auto; 
+  padding: 2rem;
+  
+  
+}
+.summery-h{
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+.summery-grid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1.5rem;
+}
+.summery-card{
+  background-color: #FFFFFF;
+  padding: 1rem 0.8rem;
+  box-shadow: 0px 0px 8px #e0d7d7;
+  border: 1px solid aliceblue;
+}
+
+.cv{
+  margin: 30px auto;
+  display: flex;
+  justify-content: center;
+  
+}
+.common-map{
+  max-width: 80%;
+}
+
+/* footer */
+.footer1{
+  display: flex;
+  justify-content: space-around;
+  margin: 0 auto;
+  align-items: center;
+  background-color: #eee8e2;
+  padding-top:3rem; 
+
+}
+.footer{
+  background-color: #eee8e2;
+  height: 60vh;
+
+}
+.footer-left{
+   padding-top:3rem;
+}
+
+.footer-left h3{
+  font-size: 1.5rem;
+  color: black;
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+  
+ 
+}
+.footer-left p{
+  font-size: 0.9rem;
+  color: black;
+  font-weight: 500;
+  padding-bottom: 1rem;
+  max-width: 350px;
+  }
+.footer-left i {
+   font-size: 2rem;
+   color: #FD6E0A;
+  }
+
+  .footer-right input{
+   display: flex;
+   flex-direction: row;
+   gap: 0.5rem;
+   border: none;
+   outline: none;
+   height: 30px;
+  
+  }
+
